@@ -1,0 +1,204 @@
+%% The first command in your LaTeX source must be the \documentclass command.
+\documentclass[acmtog]{acmart}
+\usepackage[english,ngerman]{babel}
+\usepackage[utf8]{inputenc} 
+
+%% \BibTeX command to typeset BibTeX logo in the docs
+\AtBeginDocument{%
+  \providecommand\BibTeX{{%
+    \normalfont B\kern-0.5em{\scshape i\kern-0.25em b}\kern-0.8em\TeX}}}
+    
+\copyrightyear{2024}
+\acmYear{2024}
+\citestyle{acmauthoryear}
+
+\usepackage[figurename=Fig.]{caption}
+\setcopyright{none}
+\makeatletter
+\renewcommand{\fnum@figure}{Abb. \thefigure}
+\makeatother
+\addto\captionsngerman{\renewcommand{\figurename}{Abb.}}
+\settopmatter{printacmref=false} % Removes citation information below abstract
+\renewcommand\footnotetextcopyrightpermission[1]{} % removes footnote with conference information in first column
+
+%%
+%% end of the preamble, start of the body of the document source.
+\begin{document}
+
+%%
+%% The "title" command has an optional parameter,
+%% allowing the author to define a "short title" to be used in page headers.
+\title{Anforderungen präzise formulieren: EARS, Requirements Smells und Prüfung mit Sprachmodellen}
+
+%%
+%% The "author" command and its associated commands are used to define
+%% the authors and their affiliations.
+%% Of note is the shared affiliation of the first two authors, and the
+%% "authornote" and "authornotemark" commands
+%% used to denote shared contribution to the research.
+\author{Leonore Ludolph}
+\authornote{Alle Studierenden trugen zu gleichen Teilen zu dieser Arbeit bei.}
+\author{Martin Miller}
+\authornotemark[1]
+\author{Sergej Moor}
+\authornotemark[1]
+\affiliation{%
+  \institution{Hochschule für Technik, Wirtschaft und Kultur Leipzig (HTWK Leipzig)}
+  \streetaddress{Karl-Liebknecht-Str. 132}
+  \city{Leipzig}
+  %\state{Ohio}
+  \country{Deutschland}
+  \postcode{04277}
+}
+%%
+%% By default, the full list of authors will be used in the page
+%% headers. Often, this list is too long, and will overlap
+%% other information printed in the page headers. This command allows
+%% the author to define a more concise list
+%% of authors' names for this purpose.
+\renewcommand{\shortauthors}{Ludolph, Miller und Moor}
+
+%%
+%% The abstract is a short summary of the work to be presented in the
+%% article.
+\begin{abstract}
+  (Abstract-Länge ist typischerweise 15-25 Zeilen lang, in der PDF-Darstellung) 
+  
+\end{abstract}
+
+\maketitle
+
+\section{Einleitung und Motivation}
+
+\textbf{Relevanz natürlichsprachlicher Spezifikationen}
+\begin{itemize}
+    \item Dominanz natürlicher Sprache im Requirements Engineering bei gleichzeitig struktureller Unschärfe und Mehrdeutigkeit
+    \item Erhöhtes Risiko für Fehlinterpretationen, aufwendige Nacharbeit und Terminabweichungen in späteren Phasen
+\end{itemize}
+
+\textbf{Herausforderungen der Qualitätssicherung}
+\begin{itemize}
+    \item Hoher Ressourcenbedarf und starke Abhängigkeit von individueller Expertise bei manuellen Reviews/Inspektionen
+    \item Lange nur eingeschränkte Automatisierungsunterstützung in der Praxis
+    \item Neue Analyse- und Umformulierungsoptionen durch LLMs bei gleichzeitigen Grenzen in Zuverlässigkeit und Domänenbindung
+\end{itemize}
+
+\textbf{Methodisches Ziel}
+\begin{itemize}
+    \item Frühe Reduktion sprachlicher Unschärfen und präzise Formulierung von Spezifikationen
+    \item Erhalt der ursprünglichen fachlichen Intention über den Entwicklungsprozess hinweg als Basis für *the right thing*
+\end{itemize}
+
+\textbf{Einordnung CampusBike}
+\begin{itemize}
+    \item Praktische Anwendung und Untersuchung von Ansätzen zur Qualitätsverbesserung an Reservierungsanforderungen im *CampusBike*-Szenario
+    \item Systematischer Vergleich der Verfahren sowie kritische Reflexion ihrer Stärken, Grenzen und Praxistauglichkeit
+\end{itemize}
+
+(Beschreibung von Kontext, Problemen, Anforderungen und Zielen) 
+
+
+(kurze Zusammenfassung der Struktur der Belegarbeit)
+
+Diese Arbeit ist folgendermaßen strukturiert. 
+In Kapitel ... 
+...
+...
+Abschließend ...
+
+\section{Grundlagen}
+
+(Begriffe und Definitionen)
+\subsection{CampusBike} \label{basics_campusbike}
+
+\subsection{EARS} \label{basics_ears}
+\begin{itemize}
+    \item Was ist EARS
+    \item die bekanntesten Strukturen erklären
+    \item Grenzen der  Fähigkieten (evtl erst am ende?)
+\end{itemize}
+
+\subsection{Smells} \label{basics_smells}
+\begin{itemize}
+    \item Was sind Smells?
+    \item Wie entdeckt man sie/vermeidet sie
+    \item Beispiele für Smells
+\end{itemize}
+
+\subsection{Smella} \label{basics_smella}
+\begin{itemize}
+    \item Grundidee von Smella?
+    \item kann ich das downloaden/kaufen
+    \item Funktion ? (evtl OoS)
+    \item Grenzen des Tools
+\end{itemize}
+
+\subsection{NLP} \label{basics_nlp}
+\begin{itemize}
+    \item Was ist NLP?
+    \item gängige Verfahren
+    \item NLP4RE (Evtl als eigene subsection?)
+    \item Vorteile und Grenzen
+\end{itemize}
+
+\subsection{PLACEHOLDER} \label{basics_EMPTY}
+%% ggf weitere Werkzeuge die wir nutzen, die nicht unbedingt jeder sofort kennt oder die mehrdeutig sind
+
+
+\section{Analyse von CampusBikes Anforderungsspezifikation}
+
+\subsection{Gefundene Smells}
+
+\subsubsection{selbst gefundene Smells}
+
+\subsubsection{maschinell gefundene Smells}
+
+\subsubsection{LLM gefundene Smells}
+
+\subsection{EARS konforme Anforderungspezifikation}
+
+\subsubsection{Eigene Version}
+
+\subsubsection{LLM Vorschläge, Ergänzungen}
+
+\subsection{Ergebnisse im Vergleich}
+
+
+\section{Diskussion}
+
+(Einordnung, Interpretation und Bewertung der Erkenntnisse -- (nachvollziehbare, begründbare) Meinungen sind erlaubt) 
+
+\section{Übungsaufgaben}
+(Mind. 5 Aufgaben, über welche Sie den Studierenden die Möglichkeit geben, im Selbstlernmodus zu erkennen, ob das Thema verstanden wurde. Dieser Abschnitt und entsprechend die Qualität der Übungsaufgaben gehen selbstverständlich auch in die Gesamtbewertung.)
+
+
+\section{Zusammenfassung und Ausblick}
+
+(Überblick über die gesamte Arbeit, Rückführung auf Aussagen aus Kapitel 1 durchführen, offene Punkte als neue Forschungsfragen definieren)
+
+%% The next two lines define the bibliography style to be used, and
+%% the bibliography file.
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{sample-base}
+
+%%
+%% If your work has an appendix, this is the place to put it.
+\appendix
+
+\section{Anhang 1}
+
+\subsection{Übungsaufgaben}
+
+
+\subsection{Part Two}
+
+\section{Anhang 2}
+
+\section{Anhang 3}
+
+...
+
+\end{document}
+\endinput
+%%
+%% End of file `sample-acmtog.tex'.
